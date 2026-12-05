@@ -34,6 +34,7 @@ Jika perintah `python` tidak dikenali, gunakan `py` (Windows) atau `python3` (ma
 ```text
 sistem pakar/
 ├── README.md
+├── requirements.txt
 ├── knowledge_base/rules.json     # gejala, penyebab, aturan, sumber
 ├── engine/
 │   ├── knowledge_base.py         # memuat dan memvalidasi basis pengetahuan
