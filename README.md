@@ -1,4 +1,4 @@
-# IritCek: Sistem Pakar Diagnosis Motor Matic Boros Bensin
+# DelCekMotors: Sistem Pakar Diagnosis Motor Matic Boros Bensin
 
 Aplikasi sistem pakar untuk mencari penyebab konsumsi bensin yang boros pada **motor matic injeksi**. Pengguna memilih gejala beserta tingkat keyakinannya, lalu sistem menalar dengan **Forward Chaining** dan **Certainty Factor (CF)**, kemudian menampilkan penyebab, saran, dan alasannya.
 
