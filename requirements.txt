@@ -1,0 +1,2 @@
+# Tidak ada library tambahan.
+# Cukup Python 3.8 atau lebih baru (hanya memakai pustaka standar).
