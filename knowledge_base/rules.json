@@ -1,0 +1,67 @@
+{
+  "tingkat_keyakinan": [
+    {"label": "Tidak", "cf": 0.0},
+    {"label": "Mungkin", "cf": 0.4},
+    {"label": "Kemungkinan besar", "cf": 0.6},
+    {"label": "Hampir pasti", "cf": 0.8},
+    {"label": "Pasti", "cf": 1.0}
+  ],
+  "gejala": [
+    {"kode": "G01", "kategori": "Terasa saat berkendara", "teks": "Tarikan motor terasa berat", "petunjuk": "Motor terasa lambat bergerak walau gas sudah dibuka."},
+    {"kode": "G02", "kategori": "Terasa saat berkendara", "teks": "Akselerasi atau respons gas menurun", "petunjuk": "Butuh bukaan gas lebih dalam dibanding biasanya."},
+    {"kode": "G03", "kategori": "Mesin", "teks": "Mesin brebet atau tersendat saat digas", "petunjuk": "Tenaga putus-putus ketika berakselerasi."},
+    {"kode": "G04", "kategori": "Mesin", "teks": "Langsam (idle) tidak stabil", "petunjuk": "Suara mesin naik turun atau mati saat berhenti."},
+    {"kode": "G05", "kategori": "Mesin", "teks": "Mesin sulit dihidupkan", "petunjuk": "Starter perlu dicoba berkali-kali."},
+    {"kode": "G06", "kategori": "Mesin", "teks": "Mesin terasa kasar atau cepat panas", "petunjuk": "Getaran dan suara mesin lebih kasar dari biasanya."},
+    {"kode": "G07", "kategori": "CVT (penggerak)", "teks": "Gredek saat motor mulai berjalan", "petunjuk": "Bagian belakang bergetar ketika baru jalan."},
+    {"kode": "G08", "kategori": "CVT (penggerak)", "teks": "Mesin meraung tetapi laju tidak sebanding", "petunjuk": "Suara mesin tinggi, motor tetap pelan."},
+    {"kode": "G09", "kategori": "Ban", "teks": "Ban terlihat kempis atau motor berat saat didorong", "petunjuk": "Telapak ban tampak melebar di aspal."},
+    {"kode": "G10", "kategori": "Ban", "teks": "Tekanan angin ban jarang diperiksa", "petunjuk": "Sudah lebih dari 2 minggu tidak dicek."},
+    {"kode": "G11", "kategori": "Riwayat perawatan", "teks": "Filter udara lama tidak diganti", "petunjuk": "Melewati jadwal pada buku servis."},
+    {"kode": "G12", "kategori": "Riwayat perawatan", "teks": "Busi lama tidak diperiksa atau diganti", "petunjuk": "Melewati jadwal pada buku servis."},
+    {"kode": "G13", "kategori": "Riwayat perawatan", "teks": "CVT sudah lewat jadwal servis", "petunjuk": "Belum dibersihkan atau diperiksa sesuai jadwal."},
+    {"kode": "G14", "kategori": "Riwayat perawatan", "teks": "Oli mesin sudah lewat jadwal ganti", "petunjuk": "Jarak tempuh atau waktu ganti oli terlampaui."},
+    {"kode": "G15", "kategori": "Riwayat perawatan", "teks": "Sering isi bensin eceran atau injektor tidak pernah dibersihkan", "petunjuk": "Berisiko menimbulkan kerak pada injektor."},
+    {"kode": "G16", "kategori": "Kebiasaan dan lingkungan", "teks": "Sering melewati jalan berdebu", "petunjuk": "Rute harian banyak debu atau proyek."},
+    {"kode": "G17", "kategori": "Kebiasaan dan lingkungan", "teks": "Sering membuka gas atau mengerem secara mendadak", "petunjuk": "Gaya berkendara agresif."},
+    {"kode": "G18", "kategori": "Kebiasaan dan lingkungan", "teks": "Sering menarik gas sambil menahan rem", "petunjuk": "Misalnya saat menunggu di lampu merah."},
+    {"kode": "G19", "kategori": "Kebiasaan dan lingkungan", "teks": "Sering membawa beban berat", "petunjuk": "Barang bawaan atau muatan melebihi anjuran."}
+  ],
+  "fakta_antara": {"F01": "Tenaga motor berkurang", "F02": "Pembakaran terganggu"},
+  "penyebab": [
+    {"kode": "P01", "nama": "Tekanan angin ban kurang", "deskripsi": "Hambatan gulir ban naik sehingga mesin bekerja lebih keras.", "solusi": ["Isi angin sesuai angka pada buku pedoman atau stiker motor.", "Periksa tekanan saat ban dingin secara rutin.", "Cek kemungkinan bocor halus bila angin cepat berkurang."]},
+    {"kode": "P02", "nama": "Filter udara kotor", "deskripsi": "Pasokan udara ke ruang bakar terhambat sehingga pembakaran tidak optimal.", "solusi": ["Periksa filter udara di bengkel.", "Ganti sesuai jadwal. Filter tipe basah jangan dicuci atau disemprot.", "Periksa lebih sering bila rutin melewati jalan berdebu."]},
+    {"kode": "P03", "nama": "Busi kotor atau aus", "deskripsi": "Percikan api melemah sehingga bensin tidak terbakar sempurna.", "solusi": ["Periksa warna dan celah elektroda busi.", "Ganti busi sesuai spesifikasi motor."]},
+    {"kode": "P04", "nama": "CVT kotor atau aus", "deskripsi": "Tenaga mesin tidak tersalur dengan baik ke roda belakang.", "solusi": ["Bersihkan dan periksa CVT di bengkel.", "Cek V-belt, roller, kampas ganda, dan mangkuk kopling."]},
+    {"kode": "P05", "nama": "Injektor kotor", "deskripsi": "Pola semprotan bensin terganggu akibat kerak.", "solusi": ["Bersihkan injektor dengan prosedur bengkel.", "Isi bahan bakar di SPBU sesuai oktan anjuran pabrikan."]},
+    {"kode": "P06", "nama": "Oli mesin sudah tidak optimal", "deskripsi": "Gesekan antarkomponen bertambah sehingga kerja mesin lebih berat.", "solusi": ["Ganti oli sesuai interval dan spesifikasi pabrikan.", "Periksa volume oli dan kemungkinan rembes."]},
+    {"kode": "P07", "nama": "Gaya berkendara dan beban boros", "deskripsi": "Akselerasi mendadak dan beban berlebih menaikkan kebutuhan bahan bakar.", "solusi": ["Buka gas secara bertahap dan jaga kecepatan stabil.", "Jangan menahan rem sambil menarik gas.", "Kurangi muatan yang tidak perlu."]}
+  ],
+  "aturan": [
+    {"kode": "R01", "operator": "OR", "jika": ["G01", "G02"], "maka": "F01", "cf": 1.0, "alasan": "Tarikan berat atau respons lambat menandakan tenaga berkurang."},
+    {"kode": "R02", "operator": "OR", "jika": ["G03", "G04"], "maka": "F02", "cf": 1.0, "alasan": "Brebet atau langsam tidak stabil menandakan pembakaran terganggu."},
+    {"kode": "R03", "operator": "AND", "jika": ["G09"], "maka": "P01", "cf": 0.8, "alasan": "Ban yang tampak kempis adalah tanda langsung kurang angin."},
+    {"kode": "R04", "operator": "AND", "jika": ["F01", "G10"], "maka": "P01", "cf": 0.6, "alasan": "Tenaga berkurang dan ban jarang dicek."},
+    {"kode": "R05", "operator": "AND", "jika": ["G11"], "maka": "P02", "cf": 0.6, "alasan": "Filter yang lewat jadwal berpeluang tersumbat."},
+    {"kode": "R06", "operator": "AND", "jika": ["G11", "G16"], "maka": "P02", "cf": 0.6, "alasan": "Debu mempercepat filter menjadi kotor."},
+    {"kode": "R07", "operator": "AND", "jika": ["F01", "G11"], "maka": "P02", "cf": 0.4, "alasan": "Filter tersumbat dapat membuat tarikan berat."},
+    {"kode": "R08", "operator": "AND", "jika": ["G05", "G12"], "maka": "P03", "cf": 0.8, "alasan": "Sulit hidup pada busi yang lama tidak diperiksa."},
+    {"kode": "R09", "operator": "AND", "jika": ["F02", "G12"], "maka": "P03", "cf": 0.7, "alasan": "Busi lemah membuat mesin brebet atau idle tidak stabil."},
+    {"kode": "R10", "operator": "AND", "jika": ["G07"], "maka": "P04", "cf": 0.6, "alasan": "Gredek umumnya berasal dari area kopling CVT."},
+    {"kode": "R11", "operator": "AND", "jika": ["G08"], "maka": "P04", "cf": 0.8, "alasan": "Mesin meraung tanpa laju sebanding menandakan CVT selip."},
+    {"kode": "R12", "operator": "AND", "jika": ["F01", "G13"], "maka": "P04", "cf": 0.7, "alasan": "CVT yang tidak dirawat menurunkan penyaluran tenaga."},
+    {"kode": "R13", "operator": "AND", "jika": ["F02", "G15"], "maka": "P05", "cf": 0.7, "alasan": "Kerak injektor mengganggu pembakaran."},
+    {"kode": "R14", "operator": "AND", "jika": ["F01", "G15"], "maka": "P05", "cf": 0.4, "alasan": "Injektor kotor dapat menurunkan respons gas."},
+    {"kode": "R15", "operator": "AND", "jika": ["G14"], "maka": "P06", "cf": 0.5, "alasan": "Oli yang lewat jadwal menurun kemampuannya."},
+    {"kode": "R16", "operator": "AND", "jika": ["G06", "G14"], "maka": "P06", "cf": 0.7, "alasan": "Mesin kasar atau panas dengan oli lama."},
+    {"kode": "R17", "operator": "OR", "jika": ["G17", "G18"], "maka": "P07", "cf": 0.8, "alasan": "Akselerasi agresif boros bahan bakar."},
+    {"kode": "R18", "operator": "AND", "jika": ["G19"], "maka": "P07", "cf": 0.5, "alasan": "Beban berat menambah tenaga yang dibutuhkan."}
+  ],
+  "sumber": [
+    {"judul": "AstraOtoshop - Penyebab Bensin Motor Boros", "url": "https://astraotoshop.com/article/penyebab-bensin-motor-boros"},
+    {"judul": "Carmudi - Penyebab Motor Matik Boros Bensin", "url": "https://www.carmudi.co.id/journal/penyebab-motor-matik-boros-bensin-yang-sering-dianggap-remeh/"},
+    {"judul": "kumparanOTO - Jurus Agar Motor Matik Kamu Irit Bensin", "url": "https://kumparan.com/kumparanoto/jurus-agar-motor-matik-kamu-irit-bensin-1snG6VXeZXC"},
+    {"judul": "detikOto - Penyebab Gredek di Motor Matic", "url": "https://oto.detik.com/tips-and-tricks-motor/d-8619534/ternyata-ini-penyebab-gredek-di-motor-matic"},
+    {"judul": "AutoFun - 3 Komponen CVT yang Paling Sering Aus", "url": "https://www.autofun.co.id/berita-motor/3-komponen-cvt-motor-matic-yang-paling-sering-aus-dan-cara-merawatnya-473506"}
+  ]
+}

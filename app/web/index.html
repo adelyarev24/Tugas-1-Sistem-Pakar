@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DelCekMotors - Diagnosis Motor Matic Boros Bensin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap header-inner">
+      <div class="brand-badge">
+        <span class="dot"></span>
+        <span class="brand">DelCekMotors</span>
+      </div>
+      <h1>Kenapa motor maticmu boros bensin?</h1>
+      <p class="lead">Pilih gejala yang kamu rasakan. Sistem menelusuri aturan dengan <b>Forward Chaining</b> dan menghitung tingkat keyakinan menggunakan <b>Certainty Factor</b>.</p>
+      <nav aria-label="Menu utama">
+        <button type="button" data-view="diagnosis" class="active">Diagnosis Gejala</button>
+        <button type="button" data-view="knowledge">Basis Pengetahuan</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="diagnosis">
+      <div class="info-banner">
+        <span class="info-icon">i</span>
+        <p>Khusus untuk motor matic <b>injeksi</b>. Gejala yang tidak kamu alami biarkan pada pilihan <b>Tidak</b>.</p>
+      </div>
+
+      <form id="form"></form>
+
+      <div class="actions-spacer"></div>
+      <div class="actions">
+        <div class="counter-box">
+          <span class="counter-dot"></span>
+          <span id="counter">0 gejala dipilih</span>
+        </div>
+        <div class="btn-group">
+          <button type="button" id="reset" class="secondary">Ulangi</button>
+          <button type="submit" form="form" class="primary">Mulai Diagnosis</button>
+        </div>
+      </div>
+
+      <p id="error" role="alert" hidden></p>
+      <div id="result" hidden></div>
+    </section>
+
+    <section id="knowledge" hidden></section>
+  </main>
+
+  <footer class="wrap">
+    <p class="disclaimer">Hasil bersifat edukatif dan skrining awal, bukan pengganti pemeriksaan mekanik bengkel.</p>
+    <p class="author">Adelya Revalina &middot; 241011403324 &middot; Tugas Kecerdasan Buatan</p>
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>

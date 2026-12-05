@@ -1,0 +1,12 @@
+[
+  {"id": "TC01", "nama": "Ban kempis", "input": {"G09": 1.0}, "harapan": "P01", "cf": 0.8},
+  {"id": "TC02", "nama": "Filter udara: tiga aturan digabung", "input": {"G01": 0.8, "G11": 1.0, "G16": 0.8}, "harapan": "P02", "cf": 0.85856},
+  {"id": "TC03", "nama": "Busi: sulit hidup dan brebet", "input": {"G03": 0.8, "G05": 0.8, "G12": 1.0}, "harapan": "P03", "cf": 0.8416},
+  {"id": "TC04", "nama": "CVT: gredek dan meraung", "input": {"G07": 0.8, "G08": 1.0}, "harapan": "P04", "cf": 0.896},
+  {"id": "TC05", "nama": "Injektor: idle tidak stabil", "input": {"G04": 1.0, "G15": 0.8}, "harapan": "P05", "cf": 0.56},
+  {"id": "TC06", "nama": "Oli: mesin kasar", "input": {"G06": 0.8, "G14": 1.0}, "harapan": "P06", "cf": 0.78},
+  {"id": "TC07", "nama": "Gaya berkendara dan beban", "input": {"G17": 0.8, "G19": 0.6}, "harapan": "P07", "cf": 0.748},
+  {"id": "TC08", "nama": "Gejala umum saja (tanpa penyebab)", "input": {"G01": 0.8}, "harapan": null, "cf": null},
+  {"id": "TC09", "nama": "Input kosong", "input": {}, "harapan": "ERROR", "cf": null},
+  {"id": "TC10", "nama": "Nilai keyakinan tidak valid", "input": {"G01": 5}, "harapan": "ERROR", "cf": null}
+]
