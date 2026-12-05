@@ -19,7 +19,7 @@ Aplikasi sistem pakar untuk mencari penyebab konsumsi bensin yang boros pada **m
 - Antarmuka web dengan HTML, CSS, dan JavaScript
 - Tanpa library tambahan, tidak perlu `pip install`
 
-Ekstrak berkas, buka terminal di folder `sistem pakar`, lalu pilih salah satu:
+Unduh repository ini (Code > Download ZIP), ekstrak, buka terminal di folder yang berisi `README.md`, lalu pilih salah satu:
 
 ```bash
 python app/main.py            # versi web, buka http://127.0.0.1:8000
